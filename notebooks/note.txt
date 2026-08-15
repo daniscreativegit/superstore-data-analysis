@@ -1,0 +1,16 @@
+1. Introduction
+2. Import Libraries
+3. Load Dataset
+4. Data Overview
+5. Data Cleaning
+6. Feature Engineering
+7. KPI Analysis
+8. Category Analysis
+9. Product Analysis
+10. Customer Analysis
+11. Regional Analysis
+12. Discount Analysis
+13. Time-Series Analysis
+14. Visualizations
+15. Key Insights
+16. Recommendations
